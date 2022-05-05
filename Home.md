@@ -4,6 +4,8 @@
 
 # Second Title
 
+![Test Image](https://cdn.pixabay.com/photo/2015/04/23/22/00/tree-736885__480.jpg)
+
 ## Subtitle h2
 
 This is a project to test wiki documentation
