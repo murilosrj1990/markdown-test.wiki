@@ -1,6 +1,6 @@
 # Markdown Test Project
 
-![Badges test img](https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&logoWidth=30)
+![Badges test img](https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&logoWidth=100)
 
 [Link to Second Page](https://github.com/murilosrj1990/markdown-test/wiki/Second-Page-Markdown)
 
