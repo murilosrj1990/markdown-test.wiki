@@ -1,6 +1,6 @@
 # Markdown Test Project
 
-[Link google test](https://google.com)
+[Link to Second Page](https://github.com/murilosrj1990/markdown-test/wiki/Second-Page-Markdown)
 
 # Second Title
 
