@@ -1,6 +1,6 @@
 # Markdown Test Project
 
-![Badges test img](https://img.shields.io/badge/-MARKDOWN-070707?logo=markdown&logoColor=white) ![Badges test img](https://img.shields.io/badge/-Discord-7A37B8?logo=markdown&logoColor=white)
+![Badges test img](https://img.shields.io/badge/-MARKDOWN-070707?logo=markdown&logoColor=white) ![Badges test img](https://img.shields.io/badge/-Discord-7A37B8?logo=discord&logoColor=white)
 
 [Link to Second Page](https://github.com/murilosrj1990/markdown-test/wiki/Second-Page-Markdown)
 
